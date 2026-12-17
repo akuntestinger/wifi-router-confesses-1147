@@ -22,6 +22,13 @@ python3 main.py
 
 This writes the entry plus a trailing newline to `/output/entry.txt` (creating `/output` if needed; if `/output` cannot be created or written, it falls back to `./output/entry.txt` relative to the current directory for local testing). Python 3, standard library only, deterministic, no network, no input.
 
+## Why 11:47
+
+That is the minute the house finally goes quiet, the movie reaches its
+climax, and one small blinking box gets to be held like it matters.
+The confession is deadpan on purpose: no apology, no reboot promise,
+just a router admitting the outage was a nightly bid for attention.
+
 ## License
 
 MIT - see [LICENSE](LICENSE).
